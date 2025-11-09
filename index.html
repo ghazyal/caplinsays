@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Caplin Says 🐾</title>
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <style>
+    body {
+      background-color: #fff0f6;
+      font-family: 'Poppins', sans-serif;
+      text-align: center;
+      padding-top: 100px;
+    }
+    h1 {
+      color: #ff5fa2;
+    }
+    button {
+      background-color: #ff5fa2;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      font-size: 16px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+    button:hover {
+      background-color: #ff3c8c;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🐾 Obrolan dari Caplin</h1>
+  <p>Kucing kecilnya Ghazy yang pengen nyapa kamu 😺</p>
+  <button onclick="startChat()">Mulai Obrolan</button>
+
+  <script>
+    async function startChat() {
+      await Swal.fire({
+        title: 'Haiii, aku Caplin 🐱',
+        text: 'Kucing kecilnya Ghazy, boleh aku ngobrol sebentar sama kamu?',
+        confirmButtonText: 'Boleh dong 😸',
+        confirmButtonColor: '#ff5fa2'
+      });
+
+      await Swal.fire({
+        title: 'Hehe makasii 💖',
+        text: 'Udah lama aku ga nyapa manusia baru, biasanya cuma nemenin Ghazy aja 🐾',
+        confirmButtonText: 'Lucunya 😆',
+        confirmButtonColor: '#ff5fa2'
+      });
+
+      await Swal.fire({
+        title: 'Kamu tau ga?',
+        text: 'Dulu aku sama Ghazy sering banget main bareng, dia yang ngasih nama Caplin karena hidungku mirip Charlie Chaplin 😹',
+        confirmButtonText: 'Aww gemes banget 😭',
+        confirmButtonColor: '#ff5fa2'
+      });
+
+      await Swal.fire({
+        title: 'Tapi sekarang aku udah di langit 😺☁️',
+        text: 'Tenang ajaa, aku bahagia kok, masih jagain Ghazy dari atas sini.',
+        confirmButtonText: '🥺🥺🥺',
+        confirmButtonColor: '#ff5fa2'
+      });
+
+        await Swal.fire({
+        title: 'Aku denger kamu lagi capek banget ya? 💤',
+        text: 'Katanya habis acara lama banget, berdiri selama 8 jam 😿 hebat banget kamu!',
+        confirmButtonText: 'Capeee banget banget 🥺',
+        confirmButtonColor: '#ff5fa2'
+      });
+
+      await Swal.fire({
+        title: 'Jangan lupa istirahat juga ya 😺',
+        text: 'Kata Ghazy kamu tiap hari sering banget capek, berdiri lama, kunjungan kerja kemana mana. Istirahat yaa Mahaar',
+        confirmButtonText: 'Trimakasiii yaa caplin 💕',
+        confirmButtonColor: '#ff5fa2'
+      });
+
+      await Swal.fire({
+        title: 'Hehe sama samaaa 💕',
+        text: 'Oh iya, aku titip salam ya~ katanya Ghazy nitip pesen juga buat kamu.',
+        confirmButtonText: 'Pesan apa tuh?',
+        confirmButtonColor: '#ff5fa2'
+      });
+
+      Swal.fire({
+        title: '“Jaga diri baik-baik ya, jangan terlalu capek. Aku suka liat kamu semangat.”',
+        text: '— dari Ghazy lewat Caplin 🐾',
+        icon: 'heart',
+        confirmButtonText: 'Kirim balik salamnya 💌',
+        confirmButtonColor: '#ff5fa2',
+        showCancelButton: false,
+        cancelButtonText: 'Nanti aja~',
+        cancelButtonColor: '#ffcce0'
+      }).then((res) => {
+        if (res.isConfirmed) {
+          window.location.href = "https://wa.me/6285222579364?";
+        } else {
+          Swal.fire({
+            title: 'Oke deh 😸',
+            text: 'Caplin bakal simpen pesennya dulu~',
+            confirmButtonText: 'Makasih Caplin 💖',
+            confirmButtonColor: '#ff5fa2'
+          });
+        }
+      });
+    }
+  </script>
+
+</body>
+</html>
